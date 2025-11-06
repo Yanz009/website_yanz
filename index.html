@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downloader Video TikTok By Yanz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('https://example.com/photo1.jpg'), url('https://example.com/photo2.jpg'), url('https://example.com/photo3.jpg'); /* Ganti dengan URL foto cewek yang sesuai */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: white;
+            text-align: center;
+            padding: 50px;
+            min-height: 100vh;
+        }
+        .container {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        input[type="text"] {
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+        button {
+            padding: 10px 20px;
+            background: #ff0050;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #e00045;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Downloader Video TikTok</h1>
+        <p>Masukkan link video TikTok untuk mengunduh:</p>
+        <input type="text" id="tiktokLink" placeholder="https://www.tiktok.com/@user/video/123456789">
+        <br>
+        <button onclick="downloadVideo()">Unduh Video</button>
+        <p id="status"></p>
+    </div>
+
+    <script>
+        function downloadVideo() {
+            const link = document.getElementById('tiktokLink').value;
+            const status = document.getElementById('status');
+            
+            if (!link) {
+                status.textContent = 'Masukkan link yang valid!';
+                return;
+            }
+            
+            // Simulasi download (dalam kenyataan, ini memerlukan backend/API untuk mengunduh video)
+            status.textContent = 'Mengunduh video... (Fitur ini memerlukan backend server untuk berfungsi sepenuhnya)';
+            
+            // Contoh: Menggunakan API eksternal (ganti dengan API yang valid, pastikan legal)
+            // fetch('https://api.tiktok-downloader.com/download?url=' + encodeURIComponent(link))
+            //     .then(response => response.json())
+            //     .then(data => {
+            //         if (data.videoUrl) {
+            //             window.open(data.videoUrl, '_blank');
+            //             status.textContent = 'Video berhasil diunduh!';
+            //         } else {
+            //             status.textContent = 'Gagal mengunduh video.';
+            //         }
+            //     })
+            //     .catch(error => {
+            //         status.textContent = 'Error: ' + error.message;
+            //     });
+        }
+    </script>
+</body>
+</html>
